@@ -4,7 +4,7 @@
 </div>
 
 # Overview
-Kneuron is a Chrome/Edge extension designed to streamline the Knack Builder experience through keyboard shortcuts and automatic interface enhancements. It helps developers work more efficiently by providing quick navigation and interface improvements.
+Kneuron is a Chrome/Edge extension designed to streamline the Knack Builder experience.  It helps developers work more efficiently through keyboard shortcuts and automatic interface enhancements.
 
 ## Automatic Enhancements
 * Automatically expands hidden togglers in list views

@@ -29,7 +29,7 @@ Closes modals or cancels current action
 #### Alt + 1-6 - Navigate main menu
 Quick access to main navigation items on 1st column
 
-> *3 & 4 are swapped for efficiency (Pages/Tasks)*
+> *3 & 4 are swapped for ergonomy (Pages/Tasks)*
 
 #### Alt + ` (backtick / backquote) - Go back
 Returns to previous sub-section

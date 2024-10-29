@@ -44,4 +44,4 @@ If the extension isn't working:
 
 ---
 
-**Note**: The direct installation method (Option 2) is recommended for staying up-to-date with the latest features and improvements.
+**Note**: The direct installation method (Option 1) is recommended for staying up-to-date with the latest features and improvements.

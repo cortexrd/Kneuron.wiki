@@ -10,7 +10,7 @@ Kneuron is a Chrome/Edge extension designed to streamline the Knack Builder expe
 * Incremental filtering on tables, pages and copy/move to page selector
 * Reduces long grids and lists, with fading effect. Maximum of 3 groups and/or 3 records
 * Automatically expands hidden togglers in list views
-* Makes Description text areas taller in Pages/Settings toolbox
+* Makes Description text areas larger in Pages/Settings toolbox
 * Hides beginners tooltips, except for field information
 
 ## Keyboard Shortcuts Guide

@@ -7,8 +7,8 @@ Kneuron is a Chrome/Edge extension designed to streamline the Knack Builder expe
 -   Incremental filtering on tables, pages and copy/move to page selector
 -   Reduces long grids and lists, with fading effect. Maximum of 3 groups and/or 3 records
 -   Automatically expands hidden togglers in list views
--   Makes Description text areas larger in Pages/Settings toolbox
--   Hides beginners tooltips, except for field information
+-   Makes Description and Email Message text areas larger in Pages editing toolboxes
+-   Hides beginners’ tooltips, except for field information
 
 ## Keyboard Shortcuts Guide
 
@@ -26,11 +26,11 @@ Closes modals or cancels current action
 
 ### Navigation (with Alt)
 
-#### Alt + 1-5 - Navigate vertical main menu
+#### Alt + 1-6 - Navigate vertical main menu
 
 Quick access to main navigation items on 1st column
 
->   *2 & 3 are swapped for ergonomy (Pages/Tasks)*
+>   *Some account have 5 or 6 menus, depending if you have Flows*
 
 #### Alt + W, E or R - Navigate horizontal tabs
 
@@ -57,4 +57,4 @@ Quick access to the first through fourth tools in 2nd column
 
 Written by Normand Defayette  
 Cortex R&D Inc.  
-Oct 2024
+Nov 2024

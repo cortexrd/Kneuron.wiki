@@ -2,11 +2,17 @@
 
 There are two ways to install Kneuron:
 
-## Option 1: Direct Installation (Latest Version)
+## Option 1: Chrome Web Store
 
-For access to the latest features and updates:
+1.  Visit [Kneuron on Chrome Web Store](https://chromewebstore.google.com/detail/kneuron/jdebkhogcijipfflkieonjldemijbddo)
+2.  Click "Add to Chrome"
+3.  Follow the browser prompts to complete installation
 
-1.  Download the latest version from our AWS server: [Kneuron.zip](https://ctrnd.s3.amazonaws.com/Kneuron.zip)
+## Option 2: Download Beta version from Cortex R&D Server
+
+This method is preferred if you want an early preview of the latest features and updates, before the official approval is completed on the Chrome Web Store.
+
+1.  Download from the AWS server: [**Kneuron.zip**](https://ctrnd.s3.amazonaws.com/Kneuron.zip)
 2.  Extract the ZIP file to a folder of your choice
     1.  When updating, you must overwrite all existing files
 3.  Open your Chromium-based browser (Chrome, Edge, etc.)
@@ -18,14 +24,6 @@ For access to the latest features and updates:
 6.  Click "Load unpacked"
 7.  Select the folder where you extracted Kneuron
 8.  The extension is now installed!
-
-## Option 2: Chrome Web Store
-
-Note: This method is not recommended at the moment. The Chrome Web Store is still reviewing an old version and will always be several versions behind the AWS' zip version. It will be suitable in a few weeks probably, when they finish approving version 1.4.0 (written as of Nov 27, 2024).
-
-1.  Visit [Kneuron on Chrome Web Store](https://chromewebstore.google.com/detail/kneuron/jdebkhogcijipfflkieonjldemijbddo)
-2.  Click "Add to Chrome"
-3.  Follow the browser prompts to complete installation
 
 ## Verification
 
@@ -42,5 +40,3 @@ If the extension isn't working:
 -   Try refreshing the Builder page
 -   Verify the extension is enabled in your browser
 -   If updating, make sure all old files were properly overwritten
-
-**Note**: The direct installation method (Option 1) is recommended for staying up-to-date with the latest features and improvements.

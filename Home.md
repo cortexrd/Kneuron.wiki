@@ -10,6 +10,7 @@ Kneuron is a Chrome/Edge extension designed to streamline the Knack Builder expe
 -   Automatically expands hidden togglers in list views
 -   Makes Description and Email Message text areas larger in Pages editing toolboxes
 -   Hides beginners’ tooltips, except for field information
+-   Modifies the Record History page to have sticky headers
 
 ## Keyboard Shortcuts Guide
 

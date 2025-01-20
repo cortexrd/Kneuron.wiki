@@ -11,6 +11,8 @@ Kneuron is a Chrome/Edge extension designed to streamline the Knack Builder expe
 -   Makes Description and Email Message text areas larger in Pages editing toolboxes
 -   Hides beginners’ tooltips, except for field information
 -   Modifies the Record History page to have sticky headers
+-   Truncates long text in formula fields
+
 
 ## Keyboard Shortcuts Guide
 
@@ -59,4 +61,4 @@ Quick access to the first through fourth tools in 2nd column
 
 Written by Normand Defayette  
 Cortex R&D Inc.  
-Nov 2024
+Jan 2025
